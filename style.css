@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #000;
+  color: #f2f2f2;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  display: grid;
+  place-items: center;
+}
+
+.app {
+  width: 100vw;
+  height: 100vh;
+  text-align: center;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  place-items: center;
+  background: radial-gradient(circle at center, #222 0%, #080808 70%);
+  overflow: hidden;
+}
+
+header {
+  padding-top: 6px;
+  min-height: 54px;
+}
+
+header h1 {
+  margin: 0;
+  letter-spacing: 8px;
+  font-size: clamp(22px, 2.4vw, 42px);
+  line-height: 1;
+}
+
+header p {
+  margin: 2px 0 0;
+  opacity: 0.75;
+  font-size: 12px;
+}
+
+canvas {
+  background: #000;
+  border: 4px solid #f2f2f2;
+  box-shadow: 0 0 35px rgba(255,255,255,0.22);
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  display: block;
+}
+
+.panel {
+  min-height: 34px;
+  padding-bottom: 6px;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.panel span {
+  display: inline-block;
+  margin: 2px 7px;
+}
+
+/* W fullscreen liczy się sama gra, bez ozdobników nad i pod planszą. */
+:fullscreen header,
+:fullscreen .panel {
+  display: none;
+}
+
+:fullscreen .app {
+  grid-template-rows: 1fr;
+}
