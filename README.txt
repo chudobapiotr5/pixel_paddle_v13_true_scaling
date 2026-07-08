@@ -12,3 +12,4 @@ W menu wybierz:
 3440 x 1440 21:9 ULTRAWIDE
 
 To jest logiczne 1720x720 skalowane x2 na monitorze 3440x1440.
+test deploy
